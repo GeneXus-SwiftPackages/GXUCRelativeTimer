@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXUCRelativeTimerWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXUCRelativeTimerWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXUCRelativeTimer",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXUCRelativeTimer-5.0.0.xcframework.zip",
-			checksum: "a5adb9bea9adcf2a043058c01801dfcca5d99088b4b5d4db1e25471f99097fff"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXUCRelativeTimer-5.0.4.xcframework.zip",
+			checksum: "e676382267e0b82b1cc6c9c6779659fb75f0e10af19acab1ad50c67806835aa4"
 		)
 	]
 )
